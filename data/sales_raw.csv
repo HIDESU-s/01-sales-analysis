@@ -1,0 +1,8 @@
+"order_id";"order_date";"month";"status";"customer_name";"product_name";"category";"quantity";"price";"revenue";"quantity_in_stock"
+1;"10.01.2026";"2026-01";completed;Ivan;Hoodie;Clothes;2;3500;7000;5
+1;"10.01.2026";"2026-01";completed;Ivan;T-shirt;Clothes;1;1500;1500;0
+2;"11.01.2026";"2026-01";completed;Anna;Jeans;Clothes;1;4200;4200;12
+3;"15.01.2026";"2026-01";cancelled;Ivan;Sneakers;Shoes;1;7000;7000;2
+4;"01.02.2026";"2026-02";completed;Oleg;Backpack;Accessories;3;2500;7500;20
+5;"03.02.2026";"2026-02";completed;Maria;Hoodie;Clothes;1;3500;3500;5
+5;"03.02.2026";"2026-02";completed;Maria;Sneakers;Shoes;1;7000;7000;2
